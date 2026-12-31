@@ -1,6 +1,6 @@
 ## 💫 About Me
 
-I'm a self-taught developer who enjoys building things, solving technical problems, and exploring how programming intersects with physics and electronics.
+I'm a self-taught programmer who enjoys building things, squashing bugs, and fixing that one random typo.
 
 Currently working on an AI-powered physics tutor and several game development projects.
 
