@@ -1,9 +1,14 @@
-# 💫 About Me:
-🔥 Im currently working on many programming projects!
+## 💫 About Me
 
-📚 Learning physics and electronics programming.
+I'm a self-taught developer who enjoys building things, solving technical problems, and exploring how programming intersects with physics and electronics.
 
+Currently working on an AI-powered physics tutor and several game development projects.
 
+## 📚 Interests
+- Software development and game development
+- Physics and quantum computing
+- Electronics and embedded systems
+  
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/users/702284850442403891)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/david-gandy-7b0a6b2a4/)
