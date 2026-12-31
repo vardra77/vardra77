@@ -7,7 +7,7 @@ Currently working on an AI-powered physics tutor and several game development pr
 ## 📚 Interests
 - Software development and game development
 - Physics and quantum computing
-- Electronics and embedded systems
+- Electronics
   
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/users/702284850442403891)
